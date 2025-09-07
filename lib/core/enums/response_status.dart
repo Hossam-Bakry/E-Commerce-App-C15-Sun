@@ -1,0 +1,4 @@
+enum ResponseStatus {
+  success,
+  fail,
+}
